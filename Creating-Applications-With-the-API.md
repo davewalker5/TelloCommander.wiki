@@ -59,6 +59,8 @@ catch (Exception ex)
 }
 ```
 
+Where "command" is a string containing the command and it's arguments e.g. "up 50".
+
 Note that the commander will throw exceptions if it encounters an error condition so it is recommended to run commands within a try/catch block so that exceptions can be reported and the connection then closed down cleanly as necessary.
 
 ## Closing the Current Connection
@@ -85,3 +87,19 @@ foreach (string entry  in commander.History)
     Console.WriteLine(entry);
 }
 ```
+
+## Exceptions
+
+The following custom exceptions may bethrown by the API when running a command:
+
+| Type | Meaning |
+| --- | --- |
+| CommandNotValidForConnectionTypeException | A command has been issued that is not valid for the current connection type |
+| InvalidArgumentCountException | Too many or too few arguments supplied with a command |
+| InvalidArgumentException | A numeric value is not a valid number or is out of the valid range |
+| InvalidCommandException | Command is not in the current dictionary |
+| InvalidDictionaryXmlException | Requested dictionary does not conform to the schema specified in the command dictionary XSD |
+| InvalidValueRangeException | The dictionary contains a value range in which the minimum and maximum are the wrong way round |
+| OptionalArgumentPositionException | The dictionary contains an argument list where mandatory and optional arguments are intermingled |
+| TooLowToMoveDownException | A "down" command has been issued with a value that is not valid for the current drone height |
+| ValueOutOfRangeException | A value is out of the minimum to maximum range for a command argument |
