@@ -52,7 +52,7 @@ To issue a command via a commander instance connected to a drone or the simulato
 ```csharp
 try
 {
-    RunCommand(command);
+    commander.RunCommand(command);
 }
 catch (Exception ex)
 {
