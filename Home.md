@@ -1,6 +1,6 @@
 ## About Tello Commander
 
-TelloCommander is a C# API for controlling a Tello Drone. The repository includes:
+TelloCommander is a C# API for controlling a Tello Drone. It includes:
 
 - The API
 - A demonstration console application for controlling a drone
