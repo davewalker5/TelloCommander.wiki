@@ -41,7 +41,7 @@ ITelloConnection connection = new TelloConnection(
                                     TelloConnection.DefaultTelloPort,
                                     ConnectionType.Simulator);
                             
-var commander = new DroneCommander(new connection, dictionary);
+var commander = new DroneCommander(connection, dictionary);
 commander.Connect();
 ```
 
