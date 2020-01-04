@@ -29,7 +29,7 @@ Dictionary Version:
 Please enter your option between 1 and 2 or enter 0 to quit:
 ```
 
-### Selecting an API Version
+### Selecting a Tello API Version
 
 The dictionary (or API) version determines the set of commands available to run. For mock or simulator connections, any version can be used but for connection to a real drone it's important to choose the correct version:
 
