@@ -61,3 +61,5 @@ cw 180
 wait 5
 ccw 180
 ```
+
+Note that if the sub-script file is not an absolute path to the subscript, its path is assumed to be relative to the script that calls it. In this case, there is neither absolute nor relative path specified with the rotate.txt script so it is assumed to be in the same folder as its calling script.
