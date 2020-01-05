@@ -45,6 +45,8 @@ var commander = new DroneCommander(connection, dictionary);
 commander.Connect();
 ```
 
+"version" is a string containing the API version number e.g. "1.3.0.0".
+
 ## Issuing Commands
 
 To issue a command via a commander instance connected to a drone or the simulator:
@@ -61,7 +63,7 @@ catch (Exception ex)
 
 Where "command" is a string containing the command and it's arguments e.g. "up 50".
 
-Note that the commander will throw exceptions if it encounters an error condition so it is recommended to run commands within a try/catch block so that exceptions can be reported and the connection then closed down cleanly as necessary.
+Note that the commander will throw exceptions if it encounters an error condition so it is recommended to run commands within a try/catch block so that exceptions can be reported and the drone landed and connection closed down cleanly, if necessary.
 
 ## Closing the Current Connection
 
