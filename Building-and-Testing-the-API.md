@@ -20,7 +20,6 @@ This documentation demonstrates use of the .NET command line, rather than an IDE
 To build the API and test applications, open a terminal window, change to the "src" folder of your working copy and run the following:
 
 ```
-dotnet restore TelloCommander.sln
 dotnet build TelloCommander.sln
 ```
 
