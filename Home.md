@@ -13,7 +13,7 @@ To get started with TelloCommander, it is first recommended to review the conten
 * [Building and testing the API](https://github.com/davewalker5/TelloCommander/wiki/Building-and-Testing-the-API)
 * [The demonstration application](https://github.com/davewalker5/TelloCommander/wiki/Demonstration-Application)
 * [The drone simulator](https://github.com/davewalker5/TelloCommander/wiki/Drone-Simulator)
-* [Custom commands](https://github.com/davewalker5/TelloCommander/wiki/Custom-Commands)
+* [Custom commands and scripting](https://github.com/davewalker5/TelloCommander/wiki/Custom-Commands-And-Scripting)
 
 ## Trello
 
