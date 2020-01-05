@@ -1,3 +1,9 @@
+## Referencing the API
+
+The most convenient way to reference the API is via the NuGet package:
+
+[Tello Commander on Nuget.org](https://www.nuget.org/packages/TelloCommander/)
+
 ## Main Classes and Interfaces
 
 The main code modules of interest are: 
