@@ -73,6 +73,8 @@ To close the current connection:
 commander.Disconnect();
 ```
 
+Please make sure to land the drone before closing the connection.
+
 ## Accessing Command History
 
 The last response received by the commander instance can be accessed using the "LastResponse" property e.g.
