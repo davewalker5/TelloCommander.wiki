@@ -86,7 +86,7 @@ Console.WriteLine(commander.LastResponse);
 The command/response and error history can be accessed using the  "History" property e.g.
 
 ```csharp
-foreach (string entry  in commander.History)
+foreach (string entry in commander.History)
 {
     Console.WriteLine(entry);
 }
@@ -94,7 +94,7 @@ foreach (string entry  in commander.History)
 
 ## Exceptions
 
-The following custom exceptions may bethrown by the API when running a command:
+The following custom exceptions may be thrown by the API when running a command:
 
 | Type | Meaning |
 | --- | --- |
