@@ -15,6 +15,7 @@ The main code modules of interest are:
 | ITelloConnection | TelloCommander.Interfaces | Interface describing the capabilities of a Tello connection |
 | TelloConnection  | TelloCommander.Connections | Concrete implementation of ITelloConnection for connecting to a drone or the simulator |
 | DroneCommander | TelloCommander.Commander | The main API for applications using TelloCommander |
+| ResponseParser | TelloCommander.Response | Process drone "read" command responses to usable numeric values |
 
 ## Creating a Connection to the Drone
 
