@@ -24,6 +24,7 @@ To connect to a Tello drone at the published address and on the published port:
 using TelloCommander.CommandDictionaries;
 using TelloCommander.Commander;
 using TelloCommander.Connections;
+using TelloCommander.Interfaces;
 
 var dictionary = CommandDictionary.ReadStandardDictionary(version);
 var commander = new DroneCommander(new TelloConnection(), dictionary);
