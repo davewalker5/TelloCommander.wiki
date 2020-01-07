@@ -99,6 +99,27 @@ foreach (string entry in commander.History)
 }
 ```
 
+## Processing Read Command Responses
+
+The Tello API provides a number of commands for reading the status of the drone. Many of the responses are returned as delimited strings or strings containing numbers with units. To make these values easier to use in applications built using TelloCommander, a ResponseParser class is provided in the TelloCommander.Response namespace. This exposes methods to convert the responses from the drone into usable values, as follows:
+
+| Method | Example Command | Example Response | Method Returns |
+| --- | --- | --- | --- |
+| ParseToNumber | height? | 6dm | decimal |
+| ParseToRange | temp? | 60-61C | A tuple : (decimal minimum, decimal maximum) |
+| ParseToDictionary | attitude? | pitch:9;roll:-36;yaw:-51; | Dictionary<string, string> |
+| ParseToParseToAcceleration | acceleration? | agx:-65.00;agy:31.00;agz:-994.00; | An instance of the Acceleration class, wth X, Y and Z properties |
+| ParseToAttitude | attitude? | pitch:9;roll:-36;yaw:-51; | An instance of the Attitude class, with Pitch, Roll and Yaw properties |
+| ParseToTemperature | temp? | 60-61C | An instance of the Temperature class, with Minimum and Maximum properties |
+
+For example, assuming a connected DroneCommander instance, commander, the following code snippet would retrieve the current attitude and write it to the console:
+
+```csharp
+commander.RunCommand("attitude?");
+Attitude a = ResponseParser.ParseToAttitude(commander.LastResponse);
+Console.WriteLine($"Attitude : Pitch {a.Pitch}, roll {a.Roll}, yaw {a.Yaw}");
+```
+
 ## Exceptions
 
 The following custom exceptions may be thrown by the API when running a command:
