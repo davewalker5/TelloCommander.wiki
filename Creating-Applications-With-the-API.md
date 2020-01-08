@@ -109,7 +109,7 @@ The Tello API provides a number of commands for reading the status of the drone.
 | ParseToNumber | height? | 6dm | decimal |
 | ParseToRange | temp? | 60-61C | A tuple : (decimal minimum, decimal maximum) |
 | ParseToDictionary | attitude? | pitch:9;roll:-36;yaw:-51; | Dictionary<string, string> |
-| ParseToParseToAcceleration | acceleration? | agx:-65.00;agy:31.00;agz:-994.00; | An instance of the Acceleration class, wth X, Y and Z properties |
+| ParseToAcceleration | acceleration? | agx:-65.00;agy:31.00;agz:-994.00; | An instance of the Acceleration class, wth X, Y and Z properties |
 | ParseToAttitude | attitude? | pitch:9;roll:-36;yaw:-51; | An instance of the Attitude class, with Pitch, Roll and Yaw properties |
 | ParseToTemperature | temp? | 60-61C | An instance of the Temperature class, with Minimum and Maximum properties |
 
