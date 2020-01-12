@@ -1,1 +1,0 @@
-Streaming video is not supported in the current release of the API but will be added in a future release
