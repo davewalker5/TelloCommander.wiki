@@ -50,7 +50,7 @@ takeof # Instruct the drone to take off
 
 ### Read Commands
 
-Read commands in a script, such as the "height?" command, report their results in the command history and, in the [demonstration application](Demonstration-Application), to the console.
+Read commands in a script, such as the "height?" command, report their results in the command history and, in the [demonstration application](https://github.com/davewalker5/TelloCommanderConsole), to the console.
 
 ### Sub-Scripts
 
