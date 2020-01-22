@@ -12,7 +12,7 @@ This documentation demonstrates use of the .NET command line, rather than an IDE
 | --- | --- | --- | --- |
 | TelloCommander | Class library | .NET Standard 2.1 | API |
 | TelloCommander.Tests | MS Test | .NET  Core 3.0 | Unit Tests |
-| TelloSimulator | Console | .NET Core 3.0 | Simulator that can be used with the test application to simulate control of the drone |
+| TelloSimulator | Console | .NET Core 3.0 | Simulator that can be used with the demonstration application to simulate control of the drone |
 
 ## Building the Projects
 
