@@ -1,15 +1,6 @@
-## NuGet Package References
-
-The most convenient way to reference the API is via the NuGet packages. Those relevant to monitoring and capturing drone telemerty are summarised in the table, below.
-
-| Repo | NuGet Package | Purpose |
-| --- | --- | --- |
-| [TelloCommander](https://github.com/davewalker5/TelloCommander/) | [TelloCommander](https://www.nuget.org/packages/TelloCommander/) | Core Tello control API |
-| [TelloCommanderDb](https://github.com/davewalker5/TelloCommanderDb/) | [TelloCommander.Data](https://www.nuget.org/packages/TelloCommander.Data/) | Core SQL telemetry capture API |
-| [TelloCommanderDb](https://github.com/davewalker5/TelloCommanderDb/) | [TelloCommander.Data.InMemory](https://www.nuget.org/packages/TelloCommander.Data.InMemory/) | EF database context for an in-memory database |
-| [TelloCommanderDb](https://github.com/davewalker5/TelloCommanderDb/) | [TelloCommander.Data.Sqlite](https://www.nuget.org/packages/TelloCommander.Data.Sqlite/) | EF database context for a SQLite database |
-
 ## Monitoring Drone Telemetry
+
+Note that it is necessary to connect to the drone using the API before attempting to monitor drone telemetry.
 
 The DroneStatusMonitor class reads the status from the drone, parses the raw status and presents those values to the calling application. It also provides an event subscription model for receiving updates to the drone status. Note that drone status will only be broadcast by the drone if it is in API mode.
 
@@ -112,4 +103,4 @@ The columns output to the file are as follows:
 
 ## Capturing Drone Telemetry to a SQL Database
 
-This section is under construction
+THIS SECTION IS UNDER CONSTRUCTIONS
