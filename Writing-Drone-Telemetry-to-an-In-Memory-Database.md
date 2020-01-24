@@ -16,5 +16,6 @@ The TelloCommander.Data.InMemory namespace includes a database context and assoc
 | Sessions | Each session record acts as a named "container" for the data points it contains |
 | Properties | Named properties captured from the drone e.g. "h" for height  |
 | DataPoints | The values for data points captured in the associated session |
+| Errors | If any exceptions are thrown during telemetry capture, they are logged to this table |
 
-The "Start" column on the session record is of type Date(Time) and gives the starting date and time for the session. The "Time" column on the Data Point record gives the time after the start date, in milliseconds, when the data point was recorded.
+The "Start" column on the session record is of type Date(Time) and gives the starting date and time for the session. The "Time" column on the data point record gives the time after the start date, in milliseconds, when the data point was recorded.
