@@ -2,19 +2,17 @@
 
 TelloCommander is a C# API for controlling a Tello Drone. The repository includes:
 
-- The API
+- The [API](https://github.com/davewalker5/TelloCommander/wiki/API-Summary)
 - A separate repository, [TelloCommanderConsole](https://github.com/davewalker5/TelloCommanderConsole), providing a demonstration console application for controlling a drone
 - A [drone simulator](https://github.com/davewalker5/TelloCommander/wiki/Drone-Simulator) that can take the place of a real drone for testing purposes
 
 ## Getting Started
 
-To get started with TelloCommander, it is first recommended to review the content in each of the following pages and try out the demonstration application and drone simulator before moving on to coding with the API:
+Recommended first steps in using the API are:
 
-* [Building and testing the API](https://github.com/davewalker5/TelloCommander/wiki/Building-and-Testing-the-API)
-* [The demonstration application](https://github.com/davewalker5/TelloCommander/wiki/Demonstration-Application)
-* [The drone simulator](https://github.com/davewalker5/TelloCommander/wiki/Drone-Simulator)
-* [Custom commands](https://github.com/davewalker5/TelloCommander/wiki/Custom-Commands)
-* [Scripting](https://github.com/davewalker5/TelloCommander/wiki/Scripting)
+- Build and run the [drone simulator](https://github.com/davewalker5/TelloCommander/wiki/Drone-Simulator)
+- Build and run the [demonstration application](https://github.com/davewalker5/TelloCommander/wiki/Demonstration-Application), connecting to the simulator in the first instance
+- Use the [demonstration application](https://github.com/davewalker5/TelloCommander/wiki/Demonstration-Application) to control a real drone
 
 ## Trello
 
