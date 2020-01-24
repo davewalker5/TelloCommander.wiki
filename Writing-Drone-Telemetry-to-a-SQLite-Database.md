@@ -49,7 +49,7 @@ context.Database.Migrate();
 
 ### Configuring Your Application Settings File
 
-THIS SECTION UNDER CONSTRUCTION
+Any application that wishes to use the telemetry database should have an appsettings.json file configured as described above with the "TelloCommanderDb" connection string pointing to a copy of the database created above.
 
 ## Capturing Telemetry
 
