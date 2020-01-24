@@ -32,3 +32,5 @@ The API is distributed as a set of repos and associated NuGet packages, as follo
 
 | Project Name | Type | Targets | Comments |
 | --- | --- | --- | --- |
+| TelloCommander.CommandLine | Class Library | .NET Standard 2.1 | Command-line wrappers for the TelloCommander API |
+| TelloCommander.ConsoleApp | Console | .NET Core 3.1 | The TelloCommander Demonstration Application |
