@@ -1,6 +1,6 @@
-## Referencing the API
+## Components of the API
 
-The most convenient way to reference the API is via the NuGet packages. Release 1.0.0.5 of TelloCommander introduces the ability to stream drone telemetry to a SQL database for subsequent analysis and splits the project into the following repos/libraries/NuGet packages:
+The API is distributed as a set of repos and associated NuGet packages, as follows:
 
 | Repo | NuGet Package | Purpose |
 | --- | --- | --- |
