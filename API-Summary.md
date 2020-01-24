@@ -9,17 +9,3 @@ The API is distributed as a set of repos and associated NuGet packages, as follo
 | [TelloCommanderDb](https://github.com/davewalker5/TelloCommanderDb/) | [TelloCommander.Data.InMemory](https://www.nuget.org/packages/TelloCommander.Data.InMemory/) | EF database context for an in-memory database |
 | [TelloCommanderDb](https://github.com/davewalker5/TelloCommanderDb/) | [TelloCommander.Data.Sqlite](https://www.nuget.org/packages/TelloCommander.Data.Sqlite/) | EF database context for a SQLite database |
 | [TelloCommanderConsole](https://github.com/davewalker5/TelloCommanderConsole) | [TelloCommander.CommandLine](https://www.nuget.org/packages/TelloCommander.CommandLine/) | Basis for a command-line controller for the Tello with example application |
-
-## Main Classes and Interfaces
-
-The main code modules of interest are: 
-
-| Name | Namespace | Purpose |
-| --- | --- | --- |
-| ConnectionType | TelloCommander.CommandDictionaries | Enumeration for connection types |
-| CommandDictionary | TelloCommander.CommandDictionaries | Read and contain the active command dictionary |
-| ITelloConnection | TelloCommander.Interfaces | Interface describing the capabilities of a Tello connection |
-| TelloConnection  | TelloCommander.Connections | Concrete implementation of ITelloConnection for connecting to a drone or the simulator |
-| DroneCommander | TelloCommander.Commander | The main API for applications using TelloCommander |
-| ResponseParser | TelloCommander.Response | Process drone "read" command responses to usable numeric values |
-| DroneStatusMonitor | TelloCommander.Status | Background monitoring of the status of the drone |
