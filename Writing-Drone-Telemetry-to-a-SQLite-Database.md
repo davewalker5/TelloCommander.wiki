@@ -28,7 +28,7 @@ The easiest way to do this is to use a console application to run the migrations
 }
 ```
 
-- Where <path> is the path to the folder where you wish the database to be written
+- Where _path_ is the path to the folder where you wish the database to be written
 - Set the build action on the "appsettings.json" file to Content
 - Set the "copy to output" property on the "appsettings.json" file to "Always"
 - Add the following using statements to the Program.cs file of the application:
@@ -45,7 +45,7 @@ TelloCommanderDbContext context = new TelloCommanderDbContextFactory().CreateDbC
 context.Database.Migrate();
 ```
 
-- Compile and run the application to create the SQLite database at the specified <path>
+- Compile and run the application to create the SQLite database at the specified _path_
 
 ### Configuring Your Application Settings File
 
