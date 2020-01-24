@@ -20,7 +20,7 @@ The TelloCommander.Data.InMemory namespace includes a database context and assoc
 
 The "Start" column on the session record is of type Date(Time) and gives the starting date and time for the session. The "Time" column on the data point record gives the time after the start date, in milliseconds, when the data point was recorded.
 
-## In-Memory Data Capture
+## Capturing Telemetry
 
 To implement in-memory capture, reference the TelloCommander.Data and TelloCommander.Data.InMemory assemblies and include the following using statements:
 
@@ -45,3 +45,7 @@ Thread.Sleep(60000);
 ```
 
 The fourth argument to the collector.Start() method is an enumerable collection of property names for the properties to collect. null may be passed in its place to collect all drone telemetry properties.
+
+## Querying the Data
+
+The data can be queried using the public properties of the TelloCommanderDbContext instance.
