@@ -4,7 +4,7 @@ The SQL capture implementation makes use of Entity Framework Core.
 
 The TelloCommander.Data namespace includes a collector that hooks into the DroneStatusUpdated event provided by the status monitor and writes status information to a SQL database.
 
-Seprate TelloCommander.Data._DBMS_ namespaces contain implementations of the database context and associated factory for each supported DBMS.
+Separate TelloCommander.Data._DBMS_ namespaces contain implementations of the database context and associated factory for each supported DBMS.
 
 ## Database Diagram
 
