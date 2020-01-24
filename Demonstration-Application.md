@@ -1,6 +1,8 @@
 ## TelloCommanderConsole
 
-The demonstration application uses the TelloCommander API to demonstrate how to connect to and communicate with a drone using the API, issue commands, query drone telemetry and capture telemetry to file or a SQL database It is published in its own repository:
+The demonstration application uses the TelloCommander API to demonstrate how to connect to and communicate with a drone using the API, issue commands, query drone telemetry and capture telemetry to file or a SQL database.
+
+It is published in its own repository:
 
 * [TelloCommanderConsole](https://github.com/davewalker5/TelloCommanderConsole)
 
