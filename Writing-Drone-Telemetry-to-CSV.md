@@ -1,4 +1,4 @@
-The DroneStatusMonitor supports writing status information to a CSV file at defined intervals:
+The [DroneStatusMonitor class](https://github.com/davewalker5/TelloCommander/wiki/Drone-Telemetry) supports writing status information to a CSV file at defined intervals:
 
 ```csharp
 monitor.StartCapture("path_to_file", interval_in_milliseconds);
