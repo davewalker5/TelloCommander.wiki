@@ -1,6 +1,6 @@
 ## Prerequisites
 
-You will need .NET Core 3.0 and the .NET CLI installed to build and run the API and test applications. Instructions for downloading and installing are on the .NET website:
+You will need .NET Core 3.0 and 3.1.101 installed to build and run the API and test applications. Instructions for downloading and installing are on the .NET website:
 
 [https://dotnet.microsoft.com/download](https://dotnet.microsoft.com/download)
 
