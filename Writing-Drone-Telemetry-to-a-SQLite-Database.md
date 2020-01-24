@@ -51,7 +51,7 @@ context.Database.Migrate();
 
 THIS SECTION UNDER CONSTRUCTION
 
-## Capturing Telemetry
+## Capturing Telemetry
 
 Please see the information in the [Telemetry to SQL Overview](https://github.com/davewalker5/TelloCommander/wiki/Telemetry-to-SQL-Overview) page.
 
