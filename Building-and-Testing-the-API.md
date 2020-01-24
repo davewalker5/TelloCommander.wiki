@@ -1,14 +1,14 @@
 ## Prerequisites
 
-You will need .NET Core 3.0.100 and 3.1.101 installed to build and run the API and test applications. Instructions for downloading and installing are on the .NET website:
+You will need .NET Core 3.0 and the .NET CLI installed to build and run the API and test applications. Instructions for downloading and installing are on the .NET website:
 
 [https://dotnet.microsoft.com/download](https://dotnet.microsoft.com/download)
 
 This documentation demonstrates use of the .NET command line, rather than an IDE, for building, testing and running the API and test applications.
 
-## Building the Project
+## Building the Projects
 
-To build the API and simulator, open a terminal window, change to the "src" folder of your working copy and run the following:
+To build the API and test applications, open a terminal window, change to the "src" folder of your working copy and run the following:
 
 ```
 dotnet build TelloCommander.sln
