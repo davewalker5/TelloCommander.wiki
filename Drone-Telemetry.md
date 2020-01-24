@@ -82,7 +82,7 @@ The columns output to the file are as follows:
 | Column Order | Name | Contains |
 | --- | --- | --- |
 | 1 | Date | Date and timestamp for the record |
-| 2 | Sequence | Sequence number (see [Monitoring Drone Telemetry](Monitoring-Drone-Telemetry), above) |
+| 2 | Sequence | Sequence number (see [Monitoring Drone Telemetry](#Monitoring-Drone-Telemetry), above) |
 | 3 | Pitch | The pitch of the drone |
 | 4 | Roll | The roll of the drone |
 | 5 | Yaw | The yaw of the drone |
