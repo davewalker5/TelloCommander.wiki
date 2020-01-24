@@ -1,22 +1,14 @@
 ## Prerequisites
 
-You will need .NET Core 3.0 and 3.1.101 installed to build and run the API and test applications. Instructions for downloading and installing are on the .NET website:
+You will need .NET Core 3.0.100 and 3.1.101 installed to build and run the API and test applications. Instructions for downloading and installing are on the .NET website:
 
 [https://dotnet.microsoft.com/download](https://dotnet.microsoft.com/download)
 
 This documentation demonstrates use of the .NET command line, rather than an IDE, for building, testing and running the API and test applications.
 
-## Project Structure
+## Building the Project
 
-| Project Name | Type | Targets | Comments |
-| --- | --- | --- | --- |
-| TelloCommander | Class library | .NET Standard 2.1 | API |
-| TelloCommander.Tests | MS Test | .NET  Core 3.0 | Unit Tests |
-| TelloSimulator | Console | .NET Core 3.0 | Simulator that can be used with the demonstration application to simulate control of the drone |
-
-## Building the Projects
-
-To build the API and test applications, open a terminal window, change to the "src" folder of your working copy and run the following:
+To build the API and simulator, open a terminal window, change to the "src" folder of your working copy and run the following:
 
 ```
 dotnet build TelloCommander.sln
