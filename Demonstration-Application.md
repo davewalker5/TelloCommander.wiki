@@ -4,7 +4,7 @@ The demonstration application uses the TelloCommander API to demonstrate how to 
 
 * [TelloCommanderConsole](https://github.com/davewalker5/TelloCommanderConsole)
 
-## The ConsoleCommander
+## The ConsoleCommander Class
 
 The basis of the application is the ConsoleCommander class, that demonstrates background status monitoring and capture of telemetry with an interactive console-based drone commander. Its use is illustrated, below:
 
@@ -52,4 +52,25 @@ For example, to collect the height and battery charge at 1s intervals, use the f
 
 ```
 startdbcapture MY-TELLO My-Session-1 1000 h,bat
+```
+
+## The ConsoleCommanderWrapper Class
+
+The ConsoelCommanderWrapper class is a wrapper class that prompts for the command dictionary and type of connection to use and then calls the ConsoleCommander to prompt for and execute commands, as described [above](#The-ConsoleCommander-Class).
+
+Its use is illustrated below:
+
+```csharp
+using TelloCommander.CommandLine;
+
+namespace TelloCommander.Console
+{
+    public class Program
+    {
+        public static void Main(string[] args)
+        {
+            new ConsoleCommanderWrapper().Run();
+        }
+    }
+}
 ```
