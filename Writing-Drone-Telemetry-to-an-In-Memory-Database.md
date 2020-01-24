@@ -10,7 +10,7 @@ TelloCommander.Data.InMemory
 
 There are no additional pre-requisites for telemetry capture to an in-memory SQL database.
 
-## Capturing Telemetry
+## Capturing Telemetry
 
 Please see the information in the [Telemetry to SQL Overview](https://github.com/davewalker5/TelloCommander/wiki/Telemetry-to-SQL-Overview) page.
 
