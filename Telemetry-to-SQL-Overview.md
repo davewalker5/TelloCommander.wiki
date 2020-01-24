@@ -4,7 +4,7 @@ The SQL capture implementation makes use of Entity Framework Core.
 
 The TelloCommander.Data namespace includes a collector that hooks into the DroneStatusUpdated event provided by the status monitor and writes status information to a SQL database.
 
-Seprate TelloCommander.Data.//DBMS// namespaces contain implementations of the database context and associated factory for each supported DBMS.
+Seprate TelloCommander.Data._DBMS_ namespaces contain implementations of the database context and associated factory for each supported DBMS.
 
 ## Database Diagram
 
@@ -22,7 +22,7 @@ The "Start" column on the session record is of type Date(Time) and gives the sta
 
 ## Capturing Telemetry
 
-To implement in-memory capture, reference the TelloCommander.Data and TelloCommander.Data.//DBMS// assemblies and include the following using statements:
+To implement in-memory capture, reference the TelloCommander.Data and TelloCommander.Data._DBMS_ assemblies and include the following using statements:
 
 ```csharp
 using TelloCommander.Data.Collector;
@@ -31,7 +31,7 @@ using TelloCommander.Interfaces;
 using TelloCommander.Status;
 ```
 
-You will also need to include a using statement for the the TelloCommander.Data.//DBMS// namespace.
+You will also need to include a using statement for the the TelloCommander.Data._DBMS_ namespace.
 
 The following code segment will capture the height of the drone at 1 second intervals over a 1 minute period:
 
