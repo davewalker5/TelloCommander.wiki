@@ -1,6 +1,6 @@
 ## Namespace
 
-The package, library and namespace for in-memory database capture is:
+The package, library and namespace for SQLite database capture is:
 
 ```csharp
 TelloCommander.Data.Sqlite
